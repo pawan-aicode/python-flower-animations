@@ -4,7 +4,7 @@ Two flower bouquets grown entirely from mathematics in Python. No images, no 3D 
 
 ## Python Lily Flower
 
-![Lily preview](preview-lily.png)
+[![Lily animation preview](preview-lily.gif)](python-lily-flower.mp4)
 
 Oriental lilies with ivory petals, violet hearts and procedural speckles. Tepals are parametric 3D surfaces, stems are Catmull-Rom splines swept into tapered tubes, leaves are folded lanceolate sheets and buds are lobed lathe surfaces.
 
@@ -12,7 +12,7 @@ Video: `python-lily-flower.mp4`
 
 ## Python Rose Flower
 
-![Rose preview](preview-rose.png)
+[![Rose animation preview](preview-rose.gif)](python-rose-flower.mp4)
 
 Roses built from layered whorls of cupped parametric petals around a spiral heart. Outer petals open and roll back, inner petals stay tight like a real rose.
 
